@@ -1,0 +1,139 @@
+{
+  "studio": {
+    "name": "Leadpipe Interactive",
+    "slogan": "The Independent Game & Content Creators",
+    "established": "2024",
+    "copyright": "© 2024-2026 Leadpipe Interactive. All rights reserved."
+  },
+  "team": [
+    {
+      "id": "prospero",
+      "handle": "Prospero01.mp3",
+      "role": "Founder, Creative Director, 3D Artist & Level Designer",
+      "focus": "Handles 3D modeling, GoldSrc mapping, classic GTA assets and directs projects from the top",
+      "skills": [
+        "3D Modeling",
+        "Level Design",
+        "Project Direction",
+        "GoldSrc",
+        "RenderWare",
+        "Blender",
+        "HLMV"
+      ],
+      "links": [
+        {
+          "label": "YouTube",
+          "url": "https://www.youtube.com/@prospero01.mp3"
+        },
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/prospero01.mp3/"
+        },
+        {
+          "label": "LibertyCity.net",
+          "url": "https://libertycity.net/user/Prospero01.mp3/files/"
+        },
+        {
+          "label": "ModDB",
+          "url": "https://www.moddb.com/mods/half-life-lost-white"
+        },
+        {
+          "label": "itch.io",
+          "url": "https://prospero01mp3.itch.io/"
+        },
+        {
+          "label": "TWHL Vault",
+          "url": "https://twhl.info/vault"
+        }
+      ]
+    },
+    {
+      "id": "cerrahsoytari",
+      "handle": "CerrahSoytari",
+      "role": "Project Lead & Prototyping Director",
+      "focus": "Guides prototyping direction across the studio and leads the experimental browser builds on itch.io",
+      "skills": [
+        "Project Leadership",
+        "Prototyping Direction",
+        "Concept Design",
+        "GameMaker",
+        "HTML5"
+      ],
+      "links": [
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/shovel_1973/"
+        },
+        {
+          "label": "itch.io",
+          "url": "https://itch.io/profile/leadpipe-interactive"
+        }
+      ]
+    }
+  ],
+  "platforms": [
+    {
+      "id": "moddb",
+      "name": "ModDB",
+      "subtitle": "Half-Life mods",
+      "url": "https://www.moddb.com/mods/half-life-lost-white"
+    },
+    {
+      "id": "libertycity",
+      "name": "LibertyCity.net",
+      "subtitle": "GTA III, Vice City and SA mods",
+      "url": "https://libertycity.net/user/Prospero01.mp3/files/"
+    },
+    {
+      "id": "itch",
+      "name": "itch.io",
+      "subtitle": "Browser prototypes and tests",
+      "url": "https://itch.io/profile/leadpipe-interactive"
+    },
+    {
+      "id": "twhl",
+      "name": "TWHL Vault",
+      "subtitle": "GoldSrc maps and vault files",
+      "url": "https://twhl.info/vault"
+    }
+  ],
+  "socials": [
+    {
+      "owner": "Prospero01.mp3",
+      "network": "YouTube",
+      "handle": "@prospero01.mp3",
+      "url": "https://www.youtube.com/@prospero01.mp3"
+    },
+    {
+      "owner": "Prospero01.mp3",
+      "network": "Instagram",
+      "handle": "@prospero01.mp3",
+      "url": "https://www.instagram.com/prospero01.mp3/"
+    },
+    {
+      "owner": "CerrahSoytari",
+      "network": "Instagram",
+      "handle": "@shovel_1973",
+      "url": "https://www.instagram.com/shovel_1973/"
+    }
+  ],
+  "moreModsBanner": {
+    "kicker": "OTHER RELEASES",
+    "title": "Explore Prospero01.mp3's Other Mods",
+    "body": "Pick a hub below to browse extra Half-Life maps or the wider GTA catalog",
+    "choices": [
+      {
+        "id": "twhl",
+        "label": "TWHL Vault",
+        "url": "https://twhl.info/vault",
+        "hoverLine": "Got a thing for crowbars, huh?"
+      },
+      {
+        "id": "libertycity",
+        "label": "LibertyCity.net",
+        "url": "https://libertycity.net/user/Prospero01.mp3/files/",
+        "hoverLine": "Looks like you really enjoy your freedom."
+      }
+    ]
+  }
+}
