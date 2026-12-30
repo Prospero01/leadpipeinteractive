@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Leadpipe Interactive - The Independent Game &amp; Content Creators</title>
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+
+  <div class="page-wrap">
+
+    <div class="util-bar">
+      <span>Leadpipe Interactive Network</span>
+      <div class="util-links" id="util-links"></div>
+    </div>
+
+    <header class="masthead">
+      <div class="brand-lockup">
+        <h1 class="brand-name">Leadpipe <em>Interactive</em></h1>
+        <p class="brand-slogan" id="brand-slogan">The Independent Game &amp; Content Creators</p>
+      </div>
+
+      <div class="masthead-search">
+        <input type="search" id="search-input" placeholder="Search projects, mods..." aria-label="Search projects">
+        <button type="button" id="search-btn">Find</button>
+      </div>
+    </header>
+
+    <nav class="nav-bar" aria-label="Primary">
+      <div class="nav-tabs">
+        <button type="button" class="nav-tab active" data-tab="home">Home</button>
+        <button type="button" class="nav-tab" data-tab="projects">Projects</button>
+        <button type="button" class="nav-tab" data-tab="team">Team</button>
+      </div>
+    </nav>
+
+    <div class="crumb-strip">
+      <span>LEADPIPE / <strong id="crumb-current">HOME</strong></span>
+      <span>GoldSrc / RenderWare / Web</span>
+    </div>
+
+    <main class="content-grid">
+
+      <div class="primary-col">
+
+        <section class="box" id="sec-showcase">
+          <div class="box-bar">
+            <h2>Featured Projects</h2>
+          </div>
+          <div class="showcase">
+            <div class="showcase-stage" id="showcase-stage"></div>
+            <div class="showcase-rail" id="showcase-rail"></div>
+          </div>
+        </section>
+
+        <section class="box" id="sec-projects">
+          <div class="box-bar">
+            <h2>Projects &amp; Releases</h2>
+            <div style="display:flex; gap:4px;">
+              <button type="button" class="btn active" data-view="grid">Grid</button>
+              <button type="button" class="btn" data-view="table">List</button>
+            </div>
+          </div>
+          <div class="box-body">
+            <div class="toolbar">
+              <div class="filter-strip">
+                <button type="button" class="btn active" data-cat="all">All</button>
+                <button type="button" class="btn" data-cat="gta">GTA</button>
+                <button type="button" class="btn" data-cat="halflife">Half-Life</button>
+                <button type="button" class="btn" data-cat="test">Test Builds</button>
+                <button type="button" class="btn" data-cat="twhl">TWHL Vault</button>
+              </div>
+              <div class="toolbar-right">
+                <select id="member-select" class="select-classic" aria-label="Filter by member">
+                  <option value="all">All Members</option>
+                  <option value="prospero">Prospero01.mp3</option>
+                  <option value="cerrahsoytari">CerrahSoytari</option>
+                </select>
+              </div>
+            </div>
+            <div id="projects-container"></div>
+          </div>
+        </section>
+
+        <section class="more-mods-banner" id="more-mods-banner"></section>
+
+        <section class="box" id="sec-crew" style="display:none;">
+          <div class="box-bar">
+            <h2>Team</h2>
+          </div>
+          <div class="box-body">
+            <div class="crew-grid" id="crew-grid"></div>
+          </div>
+        </section>
+
+      </div>
+
+      <aside class="side-col">
+
+        <section class="box">
+          <div class="box-bar">
+            <h3>Official Sites</h3>
+          </div>
+          <div class="box-body">
+            <div class="hub-list" id="sidebar-hubs"></div>
+          </div>
+        </section>
+
+        <section class="box">
+          <div class="box-bar">
+            <h3>Social Media</h3>
+          </div>
+          <div class="box-body">
+            <div class="hub-list" id="sidebar-socials"></div>
+          </div>
+        </section>
+
+        <section class="box">
+          <div class="box-bar">
+            <h3>Team</h3>
+          </div>
+          <div class="box-body">
+            <div class="roster-list" id="sidebar-roster"></div>
+          </div>
+        </section>
+
+      </aside>
+
+    </main>
+
+    <footer class="site-footer">
+      <span id="footer-copy">&copy; 2024-2026 Leadpipe Interactive. All rights reserved.</span>
+      <span class="slogan-foot" id="footer-slogan">The Independent Game &amp; Content Creators</span>
+    </footer>
+
+  </div>
+
+  <div class="modal-bg" id="modal-bg" role="dialog" aria-modal="true" aria-labelledby="m-title">
+    <div class="modal-win">
+      <div class="box-bar">
+        <h3 id="m-title">Project</h3>
+        <button type="button" class="btn" id="m-close">Close</button>
+      </div>
+      <div class="modal-inner">
+        <div class="spec-grid" id="m-specs"></div>
+        <p id="m-summary" style="font-size:12.5px;"></p>
+        <ul class="spec-bullets" id="m-bullets"></ul>
+        <div style="display:flex; justify-content:flex-end;">
+          <a id="m-link" class="btn primary" href="#" target="_blank" rel="noopener">Open Page &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/fallback-data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
