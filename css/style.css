@@ -1,1 +1,278 @@
+/* Leadpipe Interactive, 2008-2013 transitional game portal theme */
 
+:root {
+  --bg-page: #111316;
+  --bg-frame: #1b1e23;
+  --bg-box: #22262c;
+  --bg-box-alt: #1e2228;
+  --bg-well: #15181c;
+  --bg-row-hover: #282d35;
+
+  --line-outer: #0b0d0f;
+  --line-mid: #323842;
+  --line-hi: rgba(255, 255, 255, 0.08);
+
+  --ink-bright: #f0f3f6;
+  --ink-main: #cfd6de;
+  --ink-dim: #8b95a2;
+
+  --amber: #df7d16;
+  --amber-hi: #f29d38;
+  --amber-lo: #9c5308;
+  --steel-blue: #5a9bd4;
+  --moss-green: #6cb859;
+
+  --font-main: Tahoma, Verdana, "Segoe UI", Arial, sans-serif;
+  --font-display: "Trebuchet MS", "Segoe UI", Tahoma, sans-serif;
+  --font-mono: Consolas, "Lucida Console", "Courier New", monospace;
+}
+
+body {
+  font-family: var(--font-main);
+  color: var(--ink-main);
+  background-color: var(--bg-page);
+  background-image:
+    linear-gradient(180deg, rgba(35, 42, 50, 0.65) 0%, rgba(17, 19, 22, 0) 320px),
+    repeating-linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0.012) 0px,
+      rgba(255, 255, 255, 0.012) 1px,
+      transparent 1px,
+      transparent 4px
+    );
+  padding: 14px 10px 32px;
+}
+
+.page-wrap {
+  max-width: 1000px;
+  margin: 0 auto;
+  background: var(--bg-frame);
+  border: 1px solid #353c46;
+  box-shadow: 0 0 0 1px #090b0d, 0 12px 32px rgba(0, 0, 0, 0.75);
+}
+
+.util-bar {
+  background: linear-gradient(180deg, #1b1f24 0%, #13161a 100%);
+  border-bottom: 1px solid #0b0d0f;
+  padding: 5px 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-size: 11px;
+  color: var(--ink-dim);
+}
+
+.util-bar .util-links {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.util-bar .util-links a:hover {
+  color: var(--amber-hi);
+  text-decoration: underline;
+}
+
+.masthead {
+  position: relative;
+  padding: 22px 22px 18px;
+  background:
+    radial-gradient(ellipse at 14% 0%, rgba(223, 125, 22, 0.14), transparent 55%),
+    linear-gradient(180deg, #2e343d 0%, #20252c 60%, #181c21 100%);
+  border-top: 1px solid rgba(255, 255, 255, 0.09);
+  border-bottom: 1px solid #0b0d0f;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.brand-lockup { display: flex; flex-direction: column; }
+
+.brand-name {
+  font-family: var(--font-display);
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--ink-bright);
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.85);
+  line-height: 1.1;
+}
+
+.brand-name em { font-style: normal; color: var(--amber-hi); }
+
+.brand-slogan {
+  margin-top: 4px;
+  font-size: 12.5px;
+  color: #bcc6d1;
+  letter-spacing: 0.03em;
+}
+
+.masthead-search {
+  display: flex;
+  align-items: center;
+  background: var(--bg-well);
+  border: 1px solid #3c4450;
+  box-shadow: inset 0 1px 4px rgba(0, 0, 0, 0.7);
+  padding: 2px;
+}
+
+.masthead-search input {
+  background: transparent;
+  border: none;
+  padding: 5px 8px;
+  width: 190px;
+  font-size: 12px;
+  color: var(--ink-bright);
+}
+
+.masthead-search input:focus { outline: none; }
+
+.masthead-search button {
+  background: linear-gradient(180deg, #3c4450 0%, #272d35 100%);
+  border: 1px solid #4c5666;
+  padding: 4px 9px;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  cursor: pointer;
+  color: var(--ink-bright);
+}
+
+.masthead-search button:hover {
+  border-color: var(--amber);
+  color: var(--amber-hi);
+}
+
+.nav-bar {
+  background: linear-gradient(180deg, #363d47 0%, #252b33 50%, #1e232a 51%, #232830 100%);
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  border-bottom: 2px solid var(--amber);
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch;
+  flex-wrap: wrap;
+}
+
+.nav-tabs { display: flex; flex-wrap: wrap; }
+
+.nav-tab {
+  background: transparent;
+  border: none;
+  border-right: 1px solid #13161b;
+  box-shadow: inset -1px 0 0 rgba(255, 255, 255, 0.05);
+  padding: 10px 18px;
+  font-family: var(--font-display);
+  font-size: 12.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #cdd5de;
+  cursor: pointer;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.8);
+  transition: background 0.12s ease, color 0.12s ease;
+}
+
+.nav-tab:hover {
+  background: linear-gradient(180deg, #434c59 0%, #2b313a 100%);
+  color: #fff;
+}
+
+.nav-tab.active {
+  background: linear-gradient(180deg, #f09b37 0%, #d4710e 52%, #be6209 100%);
+  color: #121417;
+  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.35);
+}
+
+.crumb-strip {
+  background: #171a1f;
+  border-bottom: 1px solid #2b313a;
+  padding: 6px 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--ink-dim);
+}
+
+.crumb-strip strong { color: var(--amber-hi); }
+
+.content-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 280px;
+  gap: 14px;
+  padding: 14px;
+}
+
+.primary-col,
+.side-col {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.box {
+  background: var(--bg-box);
+  border: 1px solid var(--line-mid);
+  box-shadow: 0 0 0 1px var(--line-outer), inset 0 1px 0 var(--line-hi);
+}
+
+.box-bar {
+  background: linear-gradient(180deg, #323943 0%, #242931 100%);
+  border-bottom: 1px solid #0e1013;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  padding: 7px 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.box-bar h2,
+.box-bar h3 {
+  font-family: var(--font-display);
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--ink-bright);
+  text-shadow: 0 1px 2px #000;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.box-bar h2::before,
+.box-bar h3::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  background: var(--amber);
+  border: 1px solid #ffd296;
+  display: inline-block;
+}
+
+.box-body { padding: 12px; }
+
+.site-footer {
+  background: linear-gradient(180deg, #1b1f25 0%, #13161a 100%);
+  border-top: 1px solid #303640;
+  padding: 12px 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-size: 11.5px;
+  color: var(--ink-dim);
+}
+
+.site-footer .slogan-foot {
+  color: var(--amber-hi);
+  font-weight: 700;
+}
